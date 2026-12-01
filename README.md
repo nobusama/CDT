@@ -3,13 +3,14 @@
 **Towards Mechanism-Oriented AI for Cellular Understanding**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2601.01089-b31b1b.svg)](https://arxiv.org/abs/2601.01089)
+[![ESM Community Showcase](https://img.shields.io/badge/Biohub-ESM%20Community%20Showcase-5b4bdb.svg)](https://docs.biohub.ai/community/esm-community-showcase/esmc#esmc-expression)
 
 > ### The CDT series
 > A mechanism-oriented AI program that models the central dogma one layer at a time.
 >
 > | | Layer | Models | Code | Paper |
 > |---|---|---|---|---|
-> | **CDT&#8209;I** | Central dogma as architecture | overview | [CDT](https://github.com/nobusama/CDT) | [arXiv:2601.01089](https://arxiv.org/abs/2601.01089) |
+> | **CDT&#8209;I** | Central dogma as architecture | overview | [CDT](https://github.com/nobusama/CDT) | [arXiv:2601.01089](https://arxiv.org/abs/2601.01089)<br>Featured in [Biohub ESM Community Showcase](https://docs.biohub.ai/community/esm-community-showcase/esmc#esmc-expression) |
 > | **CDT&#8209;II** | DNA → RNA | transcription | [CDT2](https://github.com/nobusama/CDT2) | [arXiv:2602.08751](https://arxiv.org/abs/2602.08751)<br>[*Bioinformatics Advances* (2026)](https://doi.org/10.1093/bioadv/vbag268) |
 > | **CDT&#8209;III** | DNA → RNA → Protein | transcription + translation | [CDT3](https://github.com/nobusama/CDT3) | [arXiv:2603.23361](https://arxiv.org/abs/2603.23361) |
 >
